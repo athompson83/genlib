@@ -1,6 +1,8 @@
 name: Cross-language examples
 on:
   push:
+    branches: [main, 'release/**', 'releases/**']
+    tags: ['**']
   pull_request:
 permissions:
   contents: read
