@@ -1,6 +1,8 @@
 name: Cookbook
 on:
   push:
+    branches: [main, 'release/**', 'releases/**']
+    tags: ['**']
     paths: ['examples/cookbook/**', 'scripts/cookbook-test.sh', '.github/workflows/cookbook.yml']
   pull_request:
     paths: ['examples/cookbook/**', 'scripts/cookbook-test.sh', '.github/workflows/cookbook.yml']

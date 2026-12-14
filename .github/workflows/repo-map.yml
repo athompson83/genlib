@@ -1,6 +1,8 @@
 name: Repository map
 on:
   push:
+    branches: [main, 'release/**', 'releases/**']
+    tags: ['**']
   pull_request:
   workflow_dispatch:
 permissions:

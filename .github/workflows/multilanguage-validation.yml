@@ -1,6 +1,8 @@
 name: Multi-language validation
 on:
   push:
+    branches: [main, 'release/**', 'releases/**']
+    tags: ['**']
   pull_request:
 permissions:
   contents: read
