@@ -7,7 +7,9 @@ name: Catalog health
 # availability, identity and lifecycle, not behavior.
 on:
   schedule:
-    - cron: '17 6 * * *'
+    # Monday's install pass checks the same UTC-day sample and already
+    # includes the basic checks, so run the basic-only pass Tuesday–Sunday.
+    - cron: '17 6 * * 0,2-6'
     - cron: '41 7 * * 1'
   workflow_dispatch:
     inputs:
